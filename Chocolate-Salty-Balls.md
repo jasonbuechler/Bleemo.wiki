@@ -8,7 +8,7 @@ Sections of the addon:
 * Some Links Require Pairing, Real Debrid and or All Debrid:
 * Pair and Authorize Debrid
   * bounces to 69death for auth'ing (??)
-  * Requires 69Death addon
+  * Requires "69 Death Pairing Tool"
 * User Requests
 * Best Action Collection
 * Blamo's Collection (Direct Links)
