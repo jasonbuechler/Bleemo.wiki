@@ -19,7 +19,8 @@ Sections of the addon:
 * Digital and Blamo I WANT TO BELIEVE
 * 20 Cent Debrid Movies
 * 24/7 Shows
-  * Nonstop streams of episodes for many popular TV shows 
+  * Nonstop streams of episodes for many popular TV shows
+  * Video quality is usually SD, and the ep order might be random
 * Adults Toons Scrapers
 * Kids Toons Scrapers
 * Popular Series
