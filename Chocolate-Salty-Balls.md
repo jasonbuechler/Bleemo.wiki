@@ -21,6 +21,7 @@ Sections of the addon:
 * 24/7 Shows
   * Nonstop streams of episodes for many popular TV shows
   * Video quality is usually SD, and the ep order might be random
+  * Requires SportsDevil
 * Adults Toons Scrapers
 * Kids Toons Scrapers
 * Popular Series
