@@ -13,11 +13,11 @@ Sections of the addon:
   * Contact info to submit requests
 * Best Action Collection
   * Subsections:
-     * Top Action
-     * Action Time
-     * 20 Cents Action
-     * Action To Watch
-     * Alpha Action
+     * Top Action (## - D titles)
+     * Action Time (T - Z titles)
+     * 20 Cents Action (E - H titles)
+     * Action To Watch (I - N titles)
+     * Alpha Action (O - S titles)
 * Blamo's Collection (Direct Links)
 * CopyKatz
 * Family Time
