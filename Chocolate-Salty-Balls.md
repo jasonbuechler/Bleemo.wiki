@@ -10,7 +10,14 @@ Sections of the addon:
   * bounces to 69death for auth'ing (??)
   * Requires "69 Death Pairing Tool"
 * User Requests
+  * Contact info to submit requests
 * Best Action Collection
+  * Subsections:
+     * Top Action
+     * Action Time
+     * 20 Cents Action
+     * Action To Watch
+     * Alpha Action
 * Blamo's Collection (Direct Links)
 * CopyKatz
 * Family Time
