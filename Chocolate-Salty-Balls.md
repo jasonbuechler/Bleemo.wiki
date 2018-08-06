@@ -3,8 +3,6 @@ Misc notes here...
 ***
 
 Sections of the addon:
-* Latest News And Updates
-* Follow me on Twitter: @Daddy_Blamo
 * Some Links Require Pairing, Real Debrid and or All Debrid:
 * Pair and Authorize Debrid
   * bounces to 69death for auth'ing (??)
@@ -12,6 +10,7 @@ Sections of the addon:
 * User Requests
   * Contact info to submit requests
 * Best Action Collection
+  * Curated list(s) of action movies
   * Subsections:
      * Top Action (## - D titles)
      * Action Time (T - Z titles)
