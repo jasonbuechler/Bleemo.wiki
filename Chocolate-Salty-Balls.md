@@ -7,6 +7,8 @@ Sections of the addon:
 * Follow me on Twitter: @Daddy_Blamo
 * Some Links Require Pairing, Real Debrid and or All Debrid:
 * Pair and Authorize Debrid
+  * bounces to 69death for auth'ing (??)
+  * Requires 69Death addon
 * User Requests
 * Best Action Collection
 * Blamo's Collection (Direct Links)
